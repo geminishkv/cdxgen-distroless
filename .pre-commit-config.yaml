@@ -31,7 +31,7 @@ repos:
       - id: taplo-format        # единое форматирование TOML; --check падает, если есть что менять
         args: [--check]
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.23.3
+    rev: v0.24.2
     hooks:
       - id: markdownlint-cli2   # конфиг - .markdownlint.json
   - repo: local
